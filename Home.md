@@ -14,10 +14,6 @@ This is our agile project, our group is group(no.5)
 
 
 ## Resource list
-![Resource need](https://i.loli.net/2021/09/28/dkjRx72MikvpFVD.png)
-
-
-
 
 |Deliverables|Resource name|Amount of resources|cost|
 |--|--|--|--|
@@ -30,4 +26,5 @@ This is our agile project, our group is group(no.5)
 
 #Gant chart
 
-[Gant chart](https://easyupload.io/6somuf)
+[Gant chart](https://easyupload.io/6som
+[Gant chart2](https://ufile.io/4r4jg1pc)
